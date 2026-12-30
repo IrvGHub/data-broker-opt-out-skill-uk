@@ -113,6 +113,8 @@ Connect Chrome and your email before you start. Keep Chrome open while Claude wo
 - **How it's used here:** the skill reads the list live. This repo doesn't include a copy.
 - **To add or fix a broker:** contribute to that project, so everyone who uses the list benefits.
 
+**The UK list** (`uk-data-broker-opt-out/data/uk-brokers.csv`) was built from companies' own pages, UK regulator and preference-service pages. A few rows were found through [Delistd](https://github.com/drumandbytes/delistd)'s broker list (MIT licence); each was checked against the company's own page, and the row says so. Nothing was copied from any list with non-commercial or share-alike terms.
+
 This is an independent project. It isn't affiliated with or endorsed by Anthropic, data-brokers-list or any company on the list.
 
 ## Licence
