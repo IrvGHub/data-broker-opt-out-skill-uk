@@ -1,5 +1,27 @@
 # Loading the current list
 
+## Start with the UK list
+
+This repo keeps its own UK list at `data/uk-brokers.csv` in the skill folder. Read it first, every session. A newer copy may be on GitHub, so also try:
+
+```
+https://raw.githubusercontent.com/IrvGHub/data-broker-opt-out-skill-uk/main/uk-data-broker-opt-out/data/uk-brokers.csv?fresh=YYYY-MM-DD
+```
+
+Columns: name, category, route, url, contact, notes, how_checked, last_checked, status.
+
+| Status | What to do |
+| --- | --- |
+| `verified` | The route was opened or seen on the company's own page. Still open the page and check it today before sending |
+| `verified-link` | The link comes from a source other than the company, such as a community list. Open it and confirm it works before use |
+| `lead` | A company named in another firm's notice, with no confirmed opt-out page. Find its privacy page on its own site, check it, and tell the user it wasn't on the list |
+
+Use a `contact` address only if the same address is on the company's own page when you check. Preference services (TPS, MPS, FPS) are registrations, not erasure requests, so say that plainly.
+
+The list is small and still growing. Say how many UK rows you used, and don't claim it covers every UK broker. Then use the wider list below for anything else the search turns up.
+
+## The wider list (mostly US)
+
 The broker list is a separate public project: https://github.com/cvs0/data-brokers-list/tree/main/brokers
 
 The list is mostly US brokers, with a smaller number of UK, EU and Canadian entries. For a UK user, filter for UK relevance as described in `prioritizing.md`, and say how many entries you set aside as US-only.

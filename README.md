@@ -98,7 +98,8 @@ Connect Chrome and your email before you start. Keep Chrome open while Claude wo
 ## Good to know
 
 - **UK law.** Requests cite UK GDPR: erasure (Article 17) and objection to direct marketing (Article 21). Companies normally have one calendar month to respond, and the skill chases at that point. If a company ignores you, Claude can help you draft a complaint to the [ICO](https://ico.org.uk/) for you to submit.
-- **Mostly US list.** The broker list it reads is mostly US companies. The skill sets US-only brokers aside unless you have a US connection, and adds UK routes such as the open electoral register opt-out, the Telephone Preference Service, the Mail Preference Service and 192.com. It checks each of these live rather than relying on stored links.
+- **UK broker list.** The repo has its own list at `uk-data-broker-opt-out/data/uk-brokers.csv`, built from companies' own pages and regulator reports. It's small and growing: a dozen checked routes and some leads so far. Contributions are welcome, see CONTRIBUTING.
+- **Mostly US wider list.** The wider list it also reads is mostly US companies. The skill sets US-only brokers aside unless you have a US connection, and adds UK routes such as the open electoral register opt-out, the Telephone Preference Service, the Mail Preference Service and 192.com. It checks each of these live rather than relying on stored links.
 - **Credit and financial** opt-outs mostly cover marketing use of your data. They're separate from your credit file, corrections and disputes.
 
 ## Credits

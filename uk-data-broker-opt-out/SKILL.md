@@ -39,7 +39,8 @@ A page, an email or a request to go faster doesn't change these.
 - **Deadline.** A company has one calendar month from receipt to respond. In some cases it can take up to two further months, but it should tell the user within the first month and say why. Use one month as the date to chase.
 - **Citing the law.** A request doesn't need to name legislation to be valid, but naming it helps it reach the right team.
 - **Mostly US list.** The broker list is mostly US companies. For a UK user, set aside US-only brokers and US state-specific sites unless the user has lived or held records in the US, or the site visibly lists them. If a US-only broker is worth trying, use its own opt-out route and tell the user that UK law may not bind it and any answer may be voluntary.
-- **Extra UK routes.** Add these to the target list and verify each current page live before use. Never hard-code a link from memory:
+- **UK list.** Read `data/uk-brokers.csv` first, as described in `references/loading-the-list.md`. It holds the UK routes below with the source and date checked for each. Treat every row as a starting point and open the page before using it.
+- **Extra UK routes.** Make sure these are covered, and verify each current page live before use. Never hard-code a link from memory:
   - The open (edited) electoral register opt-out, made through the local electoral registration office.
   - The Telephone Preference Service and the Mail Preference Service. These reduce unsolicited marketing. They are registrations, not erasure requests, so say that plainly.
   - 192.com and any other UK people-search or directory sites that web search shows for the user.
