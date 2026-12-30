@@ -2,7 +2,7 @@
 
 A UK adaptation of [ghostayame's data-broker-opt-out-skill](https://github.com/ghostayame/data-broker-opt-out-skill), which was written with US residents in mind. This version asks for a UK location and writes requests under UK GDPR and the Data Protection Act 2018.
 
-> **Early version.** The UK changes have been drafted but not yet tested end to end. Try it on one category first, and open an issue if something is wrong. This is not legal advice.
+> **Early version.** The Chrome, email and CAPTCHA steps come from the original skill, unchanged. The UK list, the UK GDPR request wording and the UK routes are new, and haven't yet been tested against every site. Try it on one category first, and open an issue if a form, email step or link doesn't work. This is not legal advice.
 
 A skill that finds the sites exposing your personal information, then gets it removed. Claude searches for you, writes a removal request for each site, and submits them through Chrome and email. You approve what gets sent.
 
@@ -19,7 +19,7 @@ To begin, Claude asks for your **full name**, your **town or city and postcode a
 3. **Connect.** Claude helps you connect Chrome and your email, if they aren't connected yet.
 4. **Submit.** Claude works from High to Medium to Low, and submits your request to each site. You approve the email text and the list of companies once, and Claude sends them for you. Then it finds each confirmation email, opens the link or enters the code, finishes any steps left, and keeps a tracker, so you can stop and carry on later.
 
-The broker list is loaded fresh from [cvs0/data-brokers-list](https://github.com/cvs0/data-brokers-list/tree/main/brokers) every time.
+The skill reads this repo's UK broker list first, then the wider [cvs0/data-brokers-list](https://github.com/cvs0/data-brokers-list/tree/main/brokers). Both are loaded fresh every time.
 
 ## What it can't do
 
@@ -98,7 +98,7 @@ Connect Chrome and your email before you start. Keep Chrome open while Claude wo
 ## Good to know
 
 - **UK law.** Requests cite UK GDPR: erasure (Article 17) and objection to direct marketing (Article 21). Companies normally have one calendar month to respond, and the skill chases at that point. If a company ignores you, Claude can help you draft a complaint to the [ICO](https://ico.org.uk/) for you to submit.
-- **UK broker list.** The repo has its own list at `uk-data-broker-opt-out/data/uk-brokers.csv`, built from companies' own pages and regulator reports. It's small and growing: a dozen checked routes and some leads so far. Contributions are welcome, see CONTRIBUTING.
+- **UK broker list.** The repo has its own list at `uk-data-broker-opt-out/data/uk-brokers.csv`, built from companies' own pages and regulator reports. It has 30 entries, each with the opt-out route taken from the company's own page and the date it was checked. Some are marked `verified-link` where I saw the page only in a search result or stored copy. It's small and growing, and contributions are welcome: see CONTRIBUTING.
 - **Mostly US wider list.** The wider list it also reads is mostly US companies. The skill sets US-only brokers aside unless you have a US connection, and adds UK routes such as the open electoral register opt-out, the Telephone Preference Service, the Mail Preference Service and 192.com. It checks each of these live rather than relying on stored links.
 - **Credit and financial** opt-outs mostly cover marketing use of your data. They're separate from your credit file, corrections and disputes.
 
