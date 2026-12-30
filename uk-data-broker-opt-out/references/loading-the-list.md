@@ -8,12 +8,14 @@ This repo keeps its own UK list at `data/uk-brokers.csv` in the skill folder. Re
 https://raw.githubusercontent.com/IrvGHub/data-broker-opt-out-skill-uk/main/uk-data-broker-opt-out/data/uk-brokers.csv?fresh=YYYY-MM-DD
 ```
 
-Columns: name, category, route, url, contact, notes, how_checked, last_checked, status.
+Columns: name, category, applies_to, route, url, contact, notes, how_checked, last_checked, status.
+
+`applies_to` says who a route is for. Most rows are `everyone`. Skip rows for `business contacts` or `company directors, LLP members and people with significant control` unless that describes the user, or ask.
 
 | Status | What to do |
 | --- | --- |
-| `verified` | The route was opened or seen on the company's own page. Still open the page and check it today before sending |
-| `verified-link` | The link comes from a source other than the company, such as a community list. Open it and confirm it works before use |
+| `verified` | Someone opened the company's own page and confirmed the route. Still open it again today before sending |
+| `verified-link` | The URL and route were seen in a search result from the company's own site, or the link came from a community list, but the page wasn't opened. Open it and confirm before use |
 | `lead` | A company named in another firm's notice, with no confirmed opt-out page. Find its privacy page on its own site, check it, and tell the user it wasn't on the list |
 
 Use a `contact` address only if the same address is on the company's own page when you check. Preference services (TPS, MPS, FPS) are registrations, not erasure requests, so say that plainly.

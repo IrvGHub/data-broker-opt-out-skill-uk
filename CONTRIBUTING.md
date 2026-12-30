@@ -7,7 +7,10 @@
 - Use the company's **own** privacy or opt-out page, and open it before you add it. Put the date in `last_checked`.
 - Only add a contact email if it appears on the company's own page. Don't use addresses from third-party sites, scrapers or paid directories.
 - Don't copy from commercial or proprietary lists, or from any service that charges for its list. Find entries from public sources: regulator reports and enforcement notices, companies' own privacy notices, and what you find yourself.
-- Set `status` to `verified` if you opened the company's own page, `verified-link` if the link came from elsewhere, or `lead` if you only know the company exists. Say how you checked in `how_checked`.
+- Set `status` to `verified` only if you opened the company's own page and confirmed the route. Use `verified-link` if you only saw it in a search result or the link came from elsewhere, and `lead` if you only know the company exists. Say how you checked in `how_checked`.
+- Set `applies_to` to `everyone`, or say who the route is for, such as `business contacts` or `company directors`.
+
+**Finding more brokers.** Good public starting points are regulator reports and enforcement notices, companies' own privacy notices (they often name their data sources), and government broker registries such as those kept by California and Vermont. The registries are US-focused, so check each company's UK relevance. Open-source lists on GitHub can help, but check each one's licence before copying anything from it, and never copy from a service that sells access to its list.
 - No personal information, and no notes about how a broker behaves that will go out of date. Notes should describe what the page offers.
 
 **US or international broker missing?** Report it to [cvs0/data-brokers-list](https://github.com/cvs0/data-brokers-list).
