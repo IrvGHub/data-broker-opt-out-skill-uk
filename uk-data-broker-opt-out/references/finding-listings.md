@@ -7,7 +7,7 @@ This is pass A. The goal is to find sites that provably hold this person's infor
 Work through these in order:
 
 1. **Web search.** Search for the full name in quotes with the town, then with the county or postcode area. Try the name with words such as "address", "phone", "age" and "relatives". Try a middle name or initial if the user gave one.
-2. **Major people-search sites.** Always check 192.com, plus any UK people-search or directory sites that web search shows for the user. Check the big US people-search sites in the list project's "Start here" table (see `prioritizing.md`) only if the user has lived or held records in the US, or if web search shows them listing the user.
+2. **Major people-search sites.** Always check 192.com, plus any UK people-search or directory sites that web search shows for the user. Check the big US people-search sites in the list project's "Start here" table (see `prioritising.md`) only if the user has lived or held records in the US, or if web search shows them listing the user.
 
 If one opt-out covers several sites, finding the user on any of them is enough to mark that opt-out High. You don't need to search each one.
 
@@ -35,7 +35,7 @@ Give the reason for each, because the next step is different:
 | --- | --- |
 | The site refused a browser that isn't the user's Chrome | Open it in Chrome |
 | The site refused Chrome too | Try once more later, then ask the user to open it |
-| The app or the user's organization doesn't allow the site | Leave it. Don't try another way in. Give the user the link to do it themselves |
+| The app or the user's organisation doesn't allow the site | Leave it. Don't try another way in. Give the user the link to do it themselves |
 | The user hasn't allowed the site in Chrome | Ask whether they want to |
 | It didn't finish loading | Wait, and try once more |
 

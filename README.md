@@ -93,7 +93,7 @@ Connect Chrome and your email before you start. Keep Chrome open while Claude wo
 - Searching for yourself puts your name and town into search engines and the sites being checked.
 - The tracker stays in your own account unless you share it.
 - Browsers and email carry risks when an AI uses them. Read Anthropic's [guide to using Claude in Chrome safely](https://support.claude.com/en/articles/12902428) first.
-- Use it only for yourself, or for someone who has authorized you.
+- Use it only for yourself, or for someone who has authorised you.
 
 ## Good to know
 
@@ -108,13 +108,13 @@ Connect Chrome and your email before you start. Keep Chrome open while Claude wo
 
 **The broker list** is the work of [cvs0](https://github.com/cvs0) and the [contributors](https://github.com/cvs0/data-brokers-list/graphs/contributors) to [data-brokers-list](https://github.com/cvs0/data-brokers-list). Thank you to everyone who collects, checks and updates it. This skill depends on that work to find opt-out pages.
 
-- **License:** the project's own text and organization are under the [MIT License](https://github.com/cvs0/data-brokers-list/blob/main/LICENSE), Copyright (c) 2026 cvs0.
+- **Licence:** the project's own text and organisation are under the [MIT License](https://github.com/cvs0/data-brokers-list/blob/main/LICENSE), Copyright (c) 2026 cvs0.
 - **Its sources:** the list credits other datasets, which keep their own terms. See its [NOTICE](https://github.com/cvs0/data-brokers-list/blob/main/NOTICE).
 - **How it's used here:** the skill reads the list live. This repo doesn't include a copy.
 - **To add or fix a broker:** contribute to that project, so everyone who uses the list benefits.
 
 This is an independent project. It isn't affiliated with or endorsed by Anthropic, data-brokers-list or any company on the list.
 
-## License
+## Licence
 
 [MIT](LICENSE)

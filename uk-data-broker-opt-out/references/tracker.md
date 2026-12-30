@@ -21,7 +21,7 @@ Tell the user where it is and that it's private to them unless they share it.
 | Found | Listed, Possible match, No record found, Couldn't check, or Not searchable |
 | What it shows | The kinds of information only, such as "address, phone, relatives" |
 | Listing link | The user's page on the site, if there is one |
-| Format | Form, Email, Visit and confirm, or Mail/phone |
+| Format | Form, Email, Visit and confirm, or Post/phone |
 | Next up | You (the user), Claude, or blank |
 | Blocker | CAPTCHA, site blocked, broken form, needs ID, needs account, bounced email, or blank |
 | Next step | One plain action |

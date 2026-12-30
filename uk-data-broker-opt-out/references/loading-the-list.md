@@ -24,7 +24,7 @@ The list is small and still growing. Say how many UK rows you used, and don't cl
 
 The broker list is a separate public project: https://github.com/cvs0/data-brokers-list/tree/main/brokers
 
-The list is mostly US brokers, with a smaller number of UK, EU and Canadian entries. For a UK user, filter for UK relevance as described in `prioritizing.md`, and say how many entries you set aside as US-only.
+The list is mostly US brokers, with a smaller number of UK, EU and Canadian entries. For a UK user, filter for UK relevance as described in `prioritising.md`, and say how many entries you set aside as US-only.
 
 Load it fresh at the start of every session and every new category. Never use a remembered or saved copy as the list to work from.
 

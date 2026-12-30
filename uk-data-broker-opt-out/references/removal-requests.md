@@ -9,7 +9,7 @@ Each site gets a request made for its own process. Open the opt-out page and rea
 | **Form** | The page has fields to fill in, or a search that ends in a removal button | Link, value for each field, what to select |
 | **Email** | The page gives an address for requests, and no form | Address, subject, full text |
 | **Visit and confirm** | Opening a link and selecting a button or setting is all it takes | Link, and what to select |
-| **Mail, phone or fax** | Nothing else is offered | The number or address, and what to say or send |
+| **Post, phone or fax** | Nothing else is offered | The number or address, and what to say or send |
 
 When there's a choice, use the form. Companies often refuse requests sent by email and point to their form.
 

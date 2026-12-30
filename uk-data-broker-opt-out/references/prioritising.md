@@ -35,7 +35,7 @@ Some categories have few public listings. There, major brokers lead Medium.
 
 ## Order within Low
 
-Sites that take a quick form first, then email, then anything that needs mail or phone.
+Sites that take a quick form first, then email, then anything that needs post or phone.
 
 ## Which sites are major
 

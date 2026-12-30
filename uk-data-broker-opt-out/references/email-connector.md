@@ -1,4 +1,4 @@
-# Sending and organizing email
+# Sending and organising email
 
 An email connector lets you send the opt-out emails, read the replies, and keep all of it out of the user's main inbox. These steps work for any provider. Only the words differ.
 

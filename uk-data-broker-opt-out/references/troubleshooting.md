@@ -7,7 +7,7 @@ Try a failing step twice at most. Then record the blocker, set the next step and
 | CAPTCHA or "verify you are human" | Follow `captchas-and-tabs.md` |
 | The CAPTCHA fails even for the user | Send the "Their form doesn't work" email |
 | Page says access is denied or blocked | If you aren't using the user's Chrome, switch to it. If Chrome is refused too, ask the user to open the page. Don't disguise the visit |
-| The app or an organization's settings don't allow the site | Leave it, and give the user the link. Don't try another browser |
+| The app or an organisation's settings don't allow the site | Leave it, and give the user the link. Don't try another browser |
 | Page is blank or won't load | Try once more later. If it still fails, log it |
 | Security certificate warning | Don't continue past it. Look for a contact on another page the company runs |
 | Link is dead or goes somewhere unrelated | Search the company's own site for "privacy", "opt out" or "do not sell". Never submit details on a site that isn't the company's |
