@@ -61,7 +61,15 @@ Skip anything they've already told you. If a pasted prompt still has blanks in i
 
 If they aren't sure about a category, suggest People search, because those sites show personal details to anyone who looks.
 
-Name, town and postcode area are used to find the right listings and match records. Ask for other details, such as past towns or addresses, other names or an age, only when they're needed to tell several people apart. Ask for the email address for requests at step 2.
+Name, town and postcode area are used to find the right listings and match records. Ask for other details, such as other names or an age, only when they're needed to tell several people apart. Ask for the email address for requests at step 2.
+
+Some routes need more than that, and it saves stopping part-way to ask once, at the start, for whatever the chosen category will need:
+
+- **Previous addresses, each with its full postcode.** People-search sites such as 192.com need one removal form per name and postcode, so a former address that is left out stays listed. Ask which former addresses to cover, and don't assume you know them.
+- **A business email address**, if the user wants business-contact databases covered (sales-prospecting and B2B sites). Their removal forms usually reject personal addresses.
+- **Phone numbers**, if the user wants the preference services covered (TPS, MPS, FPS and similar), because each one asks for the numbers it blocks.
+
+If the user doesn't supply one of these, skip the routes that need it and note that once in the report. Don't raise it again.
 
 If they pick **Credit and financial**, explain first that these opt-outs mostly cover marketing use of their data, and are separate from their credit file, corrections and disputes. Get a clear yes for each company in it.
 
