@@ -2,6 +2,8 @@
 
 The broker list is a separate public project: https://github.com/cvs0/data-brokers-list/tree/main/brokers
 
+The list is mostly US brokers, with a smaller number of UK, EU and Canadian entries. For a UK user, filter for UK relevance as described in `prioritizing.md`, and say how many entries you set aside as US-only.
+
 Load it fresh at the start of every session and every new category. Never use a remembered or saved copy as the list to work from.
 
 For pass A, use all six files to look up the sites where the user was found. For pass B, work through the one category they picked. If you've already read that file in full this session, use what you read.

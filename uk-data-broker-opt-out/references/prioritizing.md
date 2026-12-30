@@ -39,7 +39,7 @@ Sites that take a quick form first, then email, then anything that needs mail or
 
 ## Which sites are major
 
-The list project picks out major brokers in a table called "Start here" on its main page. Load it fresh, with today's date at the end:
+The list project picks out major brokers in a table called "Start here" on its main page. The table is mostly US brokers, so for a UK user treat only the entries with UK relevance, plus 192.com and UK sites found in pass A, as major. Load it fresh, with today's date at the end:
 
 ```
 https://raw.githubusercontent.com/cvs0/data-brokers-list/main/README.md?fresh=YYYY-MM-DD
@@ -50,7 +50,7 @@ If you use a page reader, ask for the name of every broker in that table. The na
 ## Group and set aside
 
 - **Shared opt-outs:** rows with the same link, or notes that name a shared form, need one request. Mark the others as covered.
-- **Probably not relevant:** sites the list calls offline, obituary pages, directories for other countries, professional-license lookups, and single-state sites for states the user hasn't mentioned. Show these as groups with counts, and let the user bring any back.
+- **Probably not relevant:** sites the list calls offline, obituary pages, directories for other countries, professional-licence lookups, US state-specific sites, and US-only brokers when the user has no US connection. Show these as groups with counts, and let the user bring any back.
 
 ## Show the order
 

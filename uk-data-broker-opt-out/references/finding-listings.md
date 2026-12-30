@@ -6,8 +6,8 @@ This is pass A. The goal is to find sites that provably hold this person's infor
 
 Work through these in order:
 
-1. **Web search.** Search for the full name in quotes with the city, then with the state. Try the name with words such as "address", "phone", "age" and "relatives". Try a middle name or initial if the user gave one.
-2. **Major people-search sites.** Always check Spokeo, Whitepages, BeenVerified, Intelius, PeopleFinders, MyLife, Radaris, FastPeopleSearch and TruePeopleSearch, plus the sites in the list project's "Start here" table (see `prioritizing.md`).
+1. **Web search.** Search for the full name in quotes with the town, then with the county or postcode area. Try the name with words such as "address", "phone", "age" and "relatives". Try a middle name or initial if the user gave one.
+2. **Major people-search sites.** Always check 192.com, plus any UK people-search or directory sites that web search shows for the user. Check the big US people-search sites in the list project's "Start here" table (see `prioritizing.md`) only if the user has lived or held records in the US, or if web search shows them listing the user.
 
 If one opt-out covers several sites, finding the user on any of them is enough to mark that opt-out High. You don't need to search each one.
 
@@ -41,7 +41,7 @@ Give the reason for each, because the next step is different:
 
 ## Is it the right person?
 
-Compare the listing with the name, city and state.
+Compare the listing with the name and location (town and postcode area).
 
 | What you see | Mark it |
 | --- | --- |

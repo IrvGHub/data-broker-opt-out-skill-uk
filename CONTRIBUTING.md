@@ -2,6 +2,8 @@
 
 **Broker missing, moved or closed?** Report it to [cvs0/data-brokers-list](https://github.com/cvs0/data-brokers-list). This skill reads that list live, so fixes there reach everyone.
 
+**UK entry missing from the list?** Report it to the list project first. If it is a UK route that isn't a broker (for example a preference service), open an issue here.
+
 **Improving the skill?** Open a pull request, and keep to these points:
 
 - **Stay generic.** Don't add notes about how a particular broker behaves. They go out of date, and the page itself is the better guide. The one exception is the short list of major site names in `finding-listings.md`.

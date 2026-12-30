@@ -1,4 +1,8 @@
-# Data broker opt-out skill for Claude Desktop
+# UK data broker opt-out skill for Claude Desktop
+
+A UK adaptation of [ghostayame's data-broker-opt-out-skill](https://github.com/ghostayame/data-broker-opt-out-skill), which was written with US residents in mind. This version asks for a UK location and writes requests under UK GDPR and the Data Protection Act 2018.
+
+> **Early version.** The UK changes have been drafted but not yet tested end to end. Try it on one category first, and open an issue if something is wrong. This is not legal advice.
 
 A skill that finds the sites exposing your personal information, then gets it removed. Claude searches for you, writes a removal request for each site, and submits them through Chrome and email. You approve what gets sent.
 
@@ -8,7 +12,7 @@ There's nothing to code, and no terminal, Python or API key.
 
 ## How it works
 
-To begin, Claude asks for your **full name**, your **city and state**, and which **category** to work through: People search, Background checks, Marketing, Credit and financial, Public records, or Other.
+To begin, Claude asks for your **full name**, your **town or city and postcode area**, and which **category** to work through: People search, Background checks, Marketing, Credit and financial, Public records, or Other.
 
 1. **Find.** Claude searches the web and the major people-search sites, and lists each one that shows your information: what it shows, and the exact opt-out link. It looks each site up across every category in the broker list to find that link, and checks the site itself if there's no entry. Sites that visibly have your data are marked **High priority**. Claude then ranks the category you picked: the biggest and most visible sites are **Medium**, and the rest are **Low**.
 2. **Write.** You get a ready-to-send request for each site, in the format it needs: a form, an email, or a link to visit and confirm.
@@ -22,7 +26,7 @@ The broker list is loaded fresh from [cvs0/data-brokers-list](https://github.com
 - **Guarantee removal.** A company may decline, or ignore a request.
 - **Keep you off for good.** Data can come back when a broker collects it again. Recheck every few months.
 - **Do the human parts.** You complete CAPTCHAs, legal certifications and terms. Claude fills in everything else, gathers them so you can do several at once, and renames those tabs to start with **👉 YOU**, so you can see which ones need you.
-- **Handle ID.** It won't enter Social Security numbers, ID documents, passwords or payment details.
+- **Handle ID.** It won't enter National Insurance numbers, passport or driving licence numbers, ID documents, passwords or payment details.
 - **Give legal advice.**
 
 ## What you need
@@ -52,7 +56,7 @@ Many companies take opt-outs by email, and most confirm by email. With a connect
 
 ## Install it
 
-1. Download `data-broker-opt-out.skill` from this repo's Releases page. If there isn't one, download the repo as a ZIP, unzip it, and zip the inner `data-broker-opt-out` folder, the one with `SKILL.md` directly inside.
+1. Download `uk-data-broker-opt-out.skill` from this repo's Releases page. If there isn't one, download the repo as a ZIP, unzip it, and zip the inner `uk-data-broker-opt-out` folder, the one with `SKILL.md` directly inside.
 2. In Claude Desktop, open **Plugins** in the sidebar.
 3. Select **Add**, then **Upload plugin**, and choose the file.
 4. Check that it's turned on under **Your plugins**.
@@ -84,19 +88,22 @@ Connect Chrome and your email before you start. Keep Chrome open while Claude wo
 ## Your privacy
 
 - The skill contains no personal information and sends nothing to its authors.
-- Your details go to Claude, and to each company you approve a request to. A company needs something to match your record, so the skill uses your name, email, city and state, and asks before giving more.
-- Your city and state are used to pick out the right listings and match records.
-- Searching for yourself puts your name and city into search engines and the sites being checked.
+- Your details go to Claude, and to each company you approve a request to. A company needs something to match your record, so the skill uses your name, email, town and postcode area, and asks before giving more.
+- Your town and postcode area are used to pick out the right listings and match records.
+- Searching for yourself puts your name and town into search engines and the sites being checked.
 - The tracker stays in your own account unless you share it.
 - Browsers and email carry risks when an AI uses them. Read Anthropic's [guide to using Claude in Chrome safely](https://support.claude.com/en/articles/12902428) first.
 - Use it only for yourself, or for someone who has authorized you.
 
 ## Good to know
 
-- California runs [DROP](https://privacy.ca.gov/drop/), a free service that lets its residents send one deletion request to registered data brokers. It's separate from this skill.
-- **Credit and financial** opt-outs mostly cover marketing offers. They're separate from credit freezes, disputes and credit reports.
+- **UK law.** Requests cite UK GDPR: erasure (Article 17) and objection to direct marketing (Article 21). Companies normally have one calendar month to respond, and the skill chases at that point. If a company ignores you, Claude can help you draft a complaint to the [ICO](https://ico.org.uk/) for you to submit.
+- **Mostly US list.** The broker list it reads is mostly US companies. The skill sets US-only brokers aside unless you have a US connection, and adds UK routes such as the open electoral register opt-out, the Telephone Preference Service, the Mail Preference Service and 192.com. It checks each of these live rather than relying on stored links.
+- **Credit and financial** opt-outs mostly cover marketing use of your data. They're separate from your credit file, corrections and disputes.
 
 ## Credits
+
+**The original skill** is [ghostayame/data-broker-opt-out-skill](https://github.com/ghostayame/data-broker-opt-out-skill). This repo is a fork that adapts its workflow for the UK. Thank you to its author.
 
 **The broker list** is the work of [cvs0](https://github.com/cvs0) and the [contributors](https://github.com/cvs0/data-brokers-list/graphs/contributors) to [data-brokers-list](https://github.com/cvs0/data-brokers-list). Thank you to everyone who collects, checks and updates it. This skill depends on that work to find opt-out pages.
 
