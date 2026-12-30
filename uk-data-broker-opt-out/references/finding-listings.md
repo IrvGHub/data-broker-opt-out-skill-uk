@@ -47,9 +47,19 @@ Compare the listing with the name and location (town and postcode area).
 | --- | --- |
 | Name and city match, or the user confirms it | **Listed** |
 | Name matches, but the city is different or missing | **Possible match**: ask the user, since it may be an old address |
-| Several people with the same name | **Possible match**: show what tells them apart, such as age range or city, and ask |
+| Several people with the same name | **Possible match**: show what tells them apart, such as age range, town or source, and ask. If the site shows only partial records, see "Listings that show only part of the record" below |
 | The site searched and returned nothing | **No record found** |
 | Blocked, broken, or needs an account or payment | **Couldn't check** |
+
+### Listings that show only part of the record
+
+Some sites, 192.com for example, show only a town, postcode district, year and source (such as "ER 2011" for the electoral roll, or "Director" for a Companies House record) and charge for the full address. Don't pay, and don't try to get round it.
+
+- List every result for the name, one line each: town, postcode district, source and years. Don't guess which are the user's.
+- Mark them all **possible match** and ask the user which are theirs. They know their old addresses. Several people can share a name.
+- Record only the entries the user confirms. Name each one in the request by town, postcode district, source and years. The user doesn't have to give a full address unless the form asks for one.
+- A "Director" or "company" record usually comes from Companies House, a public register, so the site may refuse to erase it. Say so, and point to the Companies House row in the list, which covers removing a home address.
+- Electoral-roll entries come from the open register. Opting out of it (also in the list) stops new ones, but doesn't remove old ones.
 
 Never mark a site "no record found" because it wouldn't load. Don't submit anything for a possible match until the user confirms it.
 
