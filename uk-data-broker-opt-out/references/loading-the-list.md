@@ -8,7 +8,7 @@ This repo keeps its own UK list at `data/uk-brokers.csv` in the skill folder. Re
 https://raw.githubusercontent.com/IrvGHub/data-broker-opt-out-skill-uk/main/uk-data-broker-opt-out/data/uk-brokers.csv?fresh=YYYY-MM-DD
 ```
 
-Columns: name, category, applies_to, route, url, contact, notes, how_checked, last_checked, status.
+Columns: name, category, applies_to, route, url, contact, notes, how_checked, last_checked, status, ico_ref (ICO fee-payer register reference, blank where not yet confirmed).
 
 `applies_to` says who a route is for. Most rows are `everyone`. Skip rows for `business contacts` or `company directors, LLP members and people with significant control` unless that describes the user, or ask.
 
